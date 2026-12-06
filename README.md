@@ -138,8 +138,11 @@ I believe the best way to become a better developer is not just to consume tutor
 
 ### 🎓 CAMPUS COLLECTIVE
 
+<a href="https://campus-collective-five.vercel.app/">
+<img src="https://img.shields.io/badge/OPEN_LIVE_PROJECT-7B2FF7?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
 <a href="https://github.com/nugusamulatu67-ux/group-website">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-7B2FF7?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/SOURCE_CODE-00A6D6?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
