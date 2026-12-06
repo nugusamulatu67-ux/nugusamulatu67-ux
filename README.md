@@ -132,7 +132,7 @@ I believe the best way to become a better developer is not just to consume tutor
 
 <table width="100%">
 <tr>
-<td width="100%" valign="top">
+<td width="50%" valign="top">
 
 <div align="center">
 
@@ -147,8 +147,6 @@ I believe the best way to become a better developer is not just to consume tutor
 
 </div>
 
-<img width="100%" src="https://raw.githubusercontent.com/nugusamulatu67-ux/group-website/main/public/images/screenshots/dashboard.png" alt="Campus Collective dashboard screenshot"/>
-
 A shared academic workspace built for a college group — subjects, study materials, announcements, projects with milestones, quick polls, a searchable study &amp; coding video hub, and live tech news, all in a modern, responsive UI.
 
 **Project areas**
@@ -161,13 +159,9 @@ A shared academic workspace built for a college group — subjects, study materi
 <p align="center">
 <img src="https://img.shields.io/badge/STATUS-LIVE-00C853?style=flat-square"/>
 <img src="https://img.shields.io/badge/TYPE-WEB_APPLICATION-00A6D6?style=flat-square"/>
-<img src="https://img.shields.io/badge/STACK-NEXT.JS%20%7C%20DRIZZLE%20%7C%20TURSO-7B2FF7?style=flat-square"/>
 </p>
 
 </td>
-</tr>
-
-<tr>
 <td width="50%" valign="top">
 
 <div align="center">
@@ -195,6 +189,9 @@ A software services platform focused on practical technology solutions.
 </p>
 
 </td>
+</tr>
+
+<tr>
 <td width="50%" valign="top">
 
 <div align="center">
@@ -221,9 +218,6 @@ A restaurant-oriented web project featuring a digital dining and ordering experi
 </p>
 
 </td>
-</tr>
-
-<tr>
 <td width="50%" valign="top">
 
 <div align="center">
@@ -249,6 +243,9 @@ A deployed web application and part of my ongoing journey in building digital pr
 </p>
 
 </td>
+</tr>
+
+<tr>
 <td width="50%" valign="top">
 
 <div align="center">
