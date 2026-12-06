@@ -6,7 +6,7 @@
 <div align="center">
 
 <!-- ANIMATED HERO HEADER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:7B2FF7,100:00D4FF&height=230&section=header&text=NUGUSA%20MULATU&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Developer%20%7C%20Tech%20Enthusiast&descSize=17&descAlignY=58&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:7B2FF7,100:00D4FF&height=230&section=header&text=NUGUSA%20MULATU&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Developer%20%7C%20Tech%20Enthusiast&descSize=17&descAlignY=58&animation=fadeIn" alt="Nugusa Mulatu header"/>
 
 <!-- ANIMATED TYPING -->
 <a href="https://git.io/typing-svg">
@@ -45,7 +45,7 @@ I believe the best way to become a better developer is not just to consume tutor
 - 🗄️ Exploring database engineering and system design.
 - ⚡ Learning through projects, experimentation, and continuous improvement.
 
-<br clear="right"/>
+<br/>
 
 ---
 
@@ -131,6 +131,39 @@ I believe the best way to become a better developer is not just to consume tutor
 </p>
 
 <table width="100%">
+<tr>
+<td width="100%" valign="top">
+
+<div align="center">
+
+### 🎓 CAMPUS COLLECTIVE
+
+<a href="https://github.com/nugusamulatu67-ux/group-website">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-7B2FF7?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+<img width="100%" src="https://raw.githubusercontent.com/nugusamulatu67-ux/group-website/main/public/images/screenshots/dashboard.png" alt="Campus Collective dashboard screenshot"/>
+
+A shared academic workspace built for a college group — subjects, study materials, announcements, projects with milestones, quick polls, a searchable study &amp; coding video hub, and live tech news, all in a modern, responsive UI.
+
+**Project areas**
+- Subjects by year &amp; semester with live activity counts
+- Study materials with inline YouTube playback
+- Announcements with an optional Telegram channel mirror
+- Project board, milestones and quick polls with live results
+- Customizable dashboard, roles and restricted (read-only) access
+
+<p align="center">
+<img src="https://img.shields.io/badge/STATUS-LIVE-00C853?style=flat-square"/>
+<img src="https://img.shields.io/badge/TYPE-WEB_APPLICATION-00A6D6?style=flat-square"/>
+<img src="https://img.shields.io/badge/STACK-NEXT.JS%20%7C%20DRIZZLE%20%7C%20TURSO-7B2FF7?style=flat-square"/>
+</p>
+
+</td>
+</tr>
+
 <tr>
 <td width="50%" valign="top">
 
@@ -312,16 +345,6 @@ An AI-powered Ethiopian document translation project.
 
 ---
 
-<!-- TROPHIES -->
-
-<h2 align="center">✦ GITHUB TROPHIES</h2>
-
-<p align="center">
-  <img width="100%" src="https://github-profile-trophy.vercel.app/?username=nugusamulatu67-ux&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=7" />
-</p>
-
----
-
 <!-- METRICS -->
 
 <h2 align="center">✦ DEVELOPER METRICS</h2>
@@ -443,7 +466,7 @@ An AI-powered Ethiopian document translation project.
 
 <br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:7B2FF7,100:090979&height=150&section=footer&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:7B2FF7,100:090979&height=150&section=footer&animation=fadeIn" alt=""/>
 
 **© Nugusa Mulatu | Built with curiosity, creativity, and code.**
 
